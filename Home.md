@@ -122,3 +122,8 @@ Permite registrar uma nova ocorrência policial no sistema.
 
 ## 4. Diagrama de Caso de Uso UML
 <img width="1056" height="964" alt="Bem-vindo ao FigJam" src="https://github.com/user-attachments/assets/e7bd1631-c84b-44aa-8e95-943262f8e961" />
+
+---
+
+## 5. Modelo de Domínio
+<img widht="1000" height="964" alt="modelodominio.png" />
