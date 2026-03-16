@@ -11,5 +11,6 @@ A tela de login permite que usuários autorizados acessem o **Sistema Policial d
 A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma visão geral das ocorrências registradas. Ela permite que o usuário visualize rapidamente informações importantes e acesse as principais funcionalidades do sistema.
 
 <p align="center">
-<img width="1440" height="1024" alt="TG2_2_Central" src="https://github.com/user-attachments/assets/14e87e65-c6fd-4505-9e02-548f473e5208" />
+<img width="824" height="518" alt="image" src="https://github.com/user-attachments/assets/d7b37902-b4d6-4774-ac78-d94dc25f7e36" />
+
 </p>
