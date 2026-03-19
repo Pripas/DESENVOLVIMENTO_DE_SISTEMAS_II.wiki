@@ -1,3 +1,11 @@
+## Integrantes
+
+- Felipe Prioste Iraola - 10418916
+- Gabriel Machado Palacios Muñoz - 10737221
+- Giovane Zerbinato de Jesus - 10417013
+- Lara Siqueira Goes Arthuso - 10444811
+- Sabrina Miyazaki - 10723723
+
 
 ## 1. Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
