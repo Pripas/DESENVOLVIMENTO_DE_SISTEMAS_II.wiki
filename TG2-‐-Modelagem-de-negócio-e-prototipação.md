@@ -39,6 +39,8 @@ A tela de registro de ocorrência permite ao usuário inserir e cadastrar novas 
 
 ### 4. Consulta de Ocorrências
 
+A tela de consulta de ocorrência permite ao usuário visualizar as ocorrências registradas no sistema de forma organizada. Nela, é possível utilizar filtros e realizar buscas para encontrar ocorrências específicas, além de acompanhar informações como tipo, data, local e status de cada registro.
+
 <p align="center">
 <img width="956" height="601" alt="image" src="https://github.com/user-attachments/assets/518cae0b-0fc7-4a1b-a007-58d82b96dba3" />
 </p>
