@@ -11,6 +11,7 @@
 - [2. Tela Principal / Dashboard](#2-dashbord)
 - [3. Registro de Ocorrências](#3-registro-de-ocorrências)
 - [4. Consulta de Ocorrências](#4-consulta-de-ocorrências)
+- [5. Detalhes da Ocorrência](#5-detalhes-da-ocorrência)
 
 ## 1. Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
@@ -47,6 +48,8 @@ A tela de consulta de ocorrência permite ao usuário visualizar as ocorrências
 
 
 ### 5. Detalhes da Ocorrência
+
+A tela de detalhes da ocorrência permite ao usuário visualizar informações completas de um registro específico. Nela, é possível consultar dados como tipo de ocorrência, data, local, status, descrição dos fatos, testemunhas e evidências relacionadas. Além disso, a interface oferece a opção de atualizar o status da ocorrência, facilitando o acompanhamento e a gestão do caso.
 
 <p align="center">
 <img width="953" height="600" alt="image" src="https://github.com/user-attachments/assets/3730c026-7c97-46b3-b46d-0fa0ef86625c" />
