@@ -26,3 +26,9 @@ A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma
 <img width="824" height="518" alt="image" src="https://github.com/user-attachments/assets/d7b37902-b4d6-4774-ac78-d94dc25f7e36" />
 
 </p>
+
+### 3. Registro de Ococrrências
+
+<p align="center">
+<img width="952" height="602" alt="Captura de tela 2026-03-22 113531" src="https://github.com/user-attachments/assets/9f4fbb36-231a-4a59-8838-838dd15ab0fe" />
+</p>
