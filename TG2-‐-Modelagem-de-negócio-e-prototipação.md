@@ -44,3 +44,11 @@ A tela de consulta de ocorrência permite ao usuário visualizar as ocorrências
 <p align="center">
 <img width="956" height="601" alt="image" src="https://github.com/user-attachments/assets/518cae0b-0fc7-4a1b-a007-58d82b96dba3" />
 </p>
+
+
+### 5. Detalhes da Ocorrência
+
+<p align="center">
+<img width="953" height="600" alt="image" src="https://github.com/user-attachments/assets/3730c026-7c97-46b3-b46d-0fa0ef86625c" />
+</p>
+
