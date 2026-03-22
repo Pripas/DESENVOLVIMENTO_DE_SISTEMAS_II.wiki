@@ -9,6 +9,7 @@
 ##  Sumário
 - [1. Tela de login](#1-tela-de-login)
 - [2. Tela Principal / Dashboard](#2-dashbord)
+- [3. Registro de Ocorrências / Dashboard](#2-Registro de Ocorrências)
 
 ## 1. Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
@@ -28,6 +29,8 @@ A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma
 </p>
 
 ### 3. Registro de Ococrrências
+
+A tela de registro de ocorrência permite ao usuário inserir e cadastrar novas ocorrências no sistema. Nela, é possível informar o tipo de ocorrência, data, local e descrição dos fatos, além de anexar imagens para complementar as informações.
 
 <p align="center">
 <img width="952" height="602" alt="Captura de tela 2026-03-22 113531" src="https://github.com/user-attachments/assets/9f4fbb36-231a-4a59-8838-838dd15ab0fe" />
