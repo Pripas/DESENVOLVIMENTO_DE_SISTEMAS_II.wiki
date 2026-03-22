@@ -28,10 +28,16 @@ A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma
 
 </p>
 
-### 3. Registro de Ococrrências
+### 3. Registro de Ocorrências
 
 A tela de registro de ocorrência permite ao usuário inserir e cadastrar novas ocorrências no sistema. Nela, é possível informar o tipo de ocorrência, data, local e descrição dos fatos, além de anexar imagens para complementar as informações.
 
 <p align="center">
 <img width="952" height="602" alt="Captura de tela 2026-03-22 113531" src="https://github.com/user-attachments/assets/9f4fbb36-231a-4a59-8838-838dd15ab0fe" />
+</p>
+
+### 4. Consulta de Ocorrências
+
+<p align="center">
+<img width="956" height="601" alt="image" src="https://github.com/user-attachments/assets/518cae0b-0fc7-4a1b-a007-58d82b96dba3" />
 </p>
