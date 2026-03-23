@@ -9,6 +9,8 @@
 ##  Sumário
 - [2. Prototipação](#2-prototipação)
 
+## Prototipação
+
 
 ## Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
