@@ -15,7 +15,7 @@
 <p align="center">
 <img width="1536" height="1024" alt="ModeloUML_TG2" src="https://github.com/user-attachments/assets/4bfac45b-27e6-43f2-86a9-772c814e5a40" />
 </p>
-**Descrição:**A modelagem de domínio foi construída com base nas telas do sistema desenvolvidas no protótipo, principalmente nas funcionalidades de registrar ocorrência, consultar ocorrência e visualizar detalhes da ocorrência. A entidade central definida foi Ocorrência, por representar o principal elemento do sistema. A partir dela, foram identificadas outras entidades relacionadas, como Usuário, Tipo de Ocorrência, Status da Ocorrência, Local da Ocorrência, Imagem da Ocorrência, Testemunha e Evidência.
+**Descrição:** A modelagem de domínio foi construída com base nas telas do sistema desenvolvidas no protótipo, principalmente nas funcionalidades de registrar ocorrência, consultar ocorrência e visualizar detalhes da ocorrência. A entidade central definida foi Ocorrência, por representar o principal elemento do sistema. A partir dela, foram identificadas outras entidades relacionadas, como Usuário, Tipo de Ocorrência, Status da Ocorrência, Local da Ocorrência, Imagem da Ocorrência, Testemunha e Evidência.
 
 Os atributos e relacionamentos foram definidos com base nas informações exibidas e preenchidas nas telas, garantindo que o modelo representasse de forma fiel o funcionamento do sistema. Assim, a modelagem foi elaborada a partir dos casos de uso e dos elementos presentes na interface, organizando os conceitos do domínio de maneira clara e objetiva.
 
