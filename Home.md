@@ -67,23 +67,23 @@ O sistema será uma plataforma digital que permitirá o registro, consulta e ger
 #### Policial
 | Caso de Uso | Descrição |
 |-------------|-----------|
-| **Registrar ocorrência** | Permite que o policial registre uma nova ocorrência no sistema, inserindo informações como data, local, envolvidos e descrição do ocorrido |
-| **Consultar ocorrência** | Permite que o usuário busque ocorrências registradas no sistema |
-| **Atualizar ocorrência** | Permite modificar ou adicionar novas informações a uma ocorrência existente |
-| **Anexar evidências** | Permite anexar fotos, documentos ou outros arquivos relacionados à ocorrência |
+| **Registrar ocorrência** |Registrar nova ocorrência no sistema |
+| **Consultar ocorrência** | Consultar ocorrências cadastradas|
+| **Atualizar ocorrência** | Atualizar dados da ocorrência existente |
+| **Anexar evidências** | Permite anexar arquivos relacionados à ocorrência |
 
 #### Delegado
 | Caso de Uso | Descrição |
 |-------------|-----------|
-| **Revisar ocorrência** | Permite que o delegado revise as ocorrências registradas pelos policiais |
-| **Aprovar ocorrência** | Permite aprovar ocorrências após revisão |
-| **Consultar relatórios** | Permite visualizar relatórios e estatísticas do sistema |
+| **Revisar ocorrência** | Revisar ocorrências registradas |
+| **Aprovar ocorrência** | Aprovar ocorrência após análise |
+| **Consultar relatórios** | Consultar relatórios do sistema|
 
 #### Administrador
 | Caso de Uso | Descrição |
 |-------------|-----------|
-| **Gerenciar usuários** | Permite ao administrador criar, remover ou modificar usuários do sistema |
-| **Gerenciar permissões** | Permite controlar níveis de acesso dos usuários |
+| **Gerenciar usuários** | Administrar usuários do sistema|
+| **Gerenciar permissões** | Controlar níveis de acesso|
 
 > **Observação:** Caso uma ocorrência já tenha sido resolvida, o administrador pode removê-la do sistema.
 
