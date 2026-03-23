@@ -7,11 +7,12 @@
 - Sabrina Miyazaki - 10723723
 
 ##  Sumário
-- [1. Tela de login](#1-tela-de-login)
-- [2. Tela Principal / Dashboard](#2-dashbord)
-- [3. Registro de Ocorrências](#3-registro-de-ocorrências)
-- [4. Consulta de Ocorrências](#4-consulta-de-ocorrências)
-- [5. Detalhes da Ocorrência](#5-detalhes-da-ocorrência)
+- [2. Prototipação](#2-prototipação)
+- [A. Tela de login](#a-tela-de-login)
+- [B. Tela Principal / Dashboard](#b-dashbord)
+- [C. Registro de Ocorrências](#c-registro-de-ocorrências)
+- [D. Consulta de Ocorrências](#d-consulta-de-ocorrências)
+- [E. Detalhes da Ocorrência](#e-detalhes-da-ocorrência)
 
 ## 1. Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
