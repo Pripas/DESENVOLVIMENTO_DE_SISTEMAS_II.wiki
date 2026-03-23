@@ -10,7 +10,7 @@
 - [2. Prototipação](#2-prototipação)
 
 
-## 1. Tela de login
+## Tela de login
 A tela de login permite que usuários autorizados acessem o **Sistema Policial de Registro de Ocorrências**. Nela, o usuário deve inserir suas credenciais para entrar no sistema.
 
 <p align="center">
@@ -18,7 +18,7 @@ A tela de login permite que usuários autorizados acessem o **Sistema Policial d
 
 </p>
 
-### 2. Tela Principal / Dashboard
+### Tela Principal / Dashboard
 
 A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma visão geral das ocorrências registradas. Ela permite que o usuário visualize rapidamente informações importantes e acesse as principais funcionalidades do sistema.
 
@@ -27,7 +27,7 @@ A tela principal (Dashboard) é exibida após o login no sistema e apresenta uma
 
 </p>
 
-### 3. Registro de Ocorrências
+### Registro de Ocorrências
 
 A tela de registro de ocorrência permite ao usuário inserir e cadastrar novas ocorrências no sistema. Nela, é possível informar o tipo de ocorrência, data, local e descrição dos fatos, além de anexar imagens para complementar as informações.
 
@@ -35,7 +35,7 @@ A tela de registro de ocorrência permite ao usuário inserir e cadastrar novas 
 <img width="952" height="602" alt="Captura de tela 2026-03-22 113531" src="https://github.com/user-attachments/assets/9f4fbb36-231a-4a59-8838-838dd15ab0fe" />
 </p>
 
-### 4. Consulta de Ocorrências
+### Consulta de Ocorrências
 
 A tela de consulta de ocorrência permite ao usuário visualizar as ocorrências registradas no sistema de forma organizada. Nela, é possível utilizar filtros e realizar buscas para encontrar ocorrências específicas, além de acompanhar informações como tipo, data, local e status de cada registro.
 
@@ -44,7 +44,7 @@ A tela de consulta de ocorrência permite ao usuário visualizar as ocorrências
 </p>
 
 
-### 5. Detalhes da Ocorrência
+### Detalhes da Ocorrência
 
 A tela de detalhes da ocorrência permite ao usuário visualizar informações completas de um registro específico. Nela, é possível consultar dados como tipo de ocorrência, data, local, status, descrição dos fatos, testemunhas e evidências relacionadas. Além disso, a interface oferece a opção de atualizar o status da ocorrência, facilitando o acompanhamento e a gestão do caso.
 
