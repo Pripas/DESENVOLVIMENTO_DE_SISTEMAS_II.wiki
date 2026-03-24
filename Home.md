@@ -122,11 +122,3 @@ Permite registrar uma nova ocorrência policial no sistema.
 
 ## 4. Diagrama de Caso de Uso UML
 <img width="1056" height="964" alt="Bem-vindo ao FigJam" src="https://github.com/user-attachments/assets/e7bd1631-c84b-44aa-8e95-943262f8e961" />
-
----
-
-## 5. Modelo de Domínio
-<img width="1056" height="967" alt="modelodominio (4)" src="https://github.com/user-attachments/assets/850faf6a-f14a-40c0-8d2d-0ebc18bbe611" />
-
-
-**Descrição:** O modelo de domínio foi criado analisando o cenário de negócio do sistema e os casos de uso definidos anteriormente. Primeiro foram identificados os principais elementos do problema, observando palavras importantes na descrição do sistema, como ocorrência, policial, delegado, evidência, entre outros. Esses conceitos representam partes do mundo real envolvidas no registro de ocorrências e foram transformados em classes no modelo. Após definir as classes principais do domínio, também foram definidos os atributos de cada uma delas, representando as principais informações desses elementos. Por fim, foram definidos os relacionamentos e as quantidades entre as classes, mostrando como esses elementos se conectam e interagem.
