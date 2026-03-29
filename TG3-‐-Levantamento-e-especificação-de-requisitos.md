@@ -14,7 +14,7 @@
 
 ### Requisitos Funcionais
 
-| Tipo | Requisito | Prioridade |
+| Tipo de Requisito | Requisito | Prioridade |
 |---|---|---|
 | RF | O policial pode registrar uma nova ocorrência, preenchendo tipo, data, local, descrição e envolvidos. | Alta |
 | RF | O policial pode anexar evidências (imagens, documentos e vídeos) a uma ocorrência. | Alta |
