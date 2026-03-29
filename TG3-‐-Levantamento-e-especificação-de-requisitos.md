@@ -72,3 +72,15 @@
 |---|---|---|
 | RNF | O registro de uma ocorrência deve ser concluído pelo sistema em até 5 segundos após a confirmação do usuário. | Alta |
 
+---
+
+### Regras de Negócio
+
+
+| - | Descrição |
+|---|---|
+| RN | Toda ocorrência registrada recebe automaticamente um número de protocolo único e sequencial. Esse número não pode ser alterado após a criação. |
+| RN| O registro exige obrigatoriamente: tipo de ocorrência, data e hora do fato, local, descrição dos fatos e identificação do policial responsável. |
+| RN| Uma ocorrência com status "Aprovada" não pode ser editada diretamente. Qualquer alteração deve ser solicitada ao delegado, que pode reabrir o registro mediante justificativa registrada. |
+| RN | Ocorrências não podem ser excluídas do sistema. Apenas o delegado pode arquivá-las após resolução, mantendo o registro histórico. |
+| RN | Cada ocorrência tem um policial responsável. A transferência de responsabilidade deve ser registrada formalmente no histórico da ocorrência. |
