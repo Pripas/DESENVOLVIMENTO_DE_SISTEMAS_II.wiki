@@ -21,7 +21,7 @@
 | RF | O delegado pode aprovar ou devolver uma ocorrência ao policial responsável, com justificativa registrada. | Alta |
 | RF | O administrador pode cadastrar, editar, ativar e desativar usuários do sistema. | Alta |
 | RF | O administrador pode gerenciar os perfis de acesso e permissões de cada usuário. | Alta |
-| RF | O delegado pode arquivar ocorrências já resolvidas, mantendo o registro no sistema. | Média |
 | RNF | Por questões de segurança, o usuário deve realizar autenticação com duplo fator ao acessar funcionalidades administrativas. | Alta |
+| RF | O delegado pode arquivar ocorrências já resolvidas, mantendo o registro no sistema. | Média |
 
 ---
