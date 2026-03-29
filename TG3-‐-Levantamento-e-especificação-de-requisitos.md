@@ -7,7 +7,22 @@
 - Sabrina Miyazaki - 10723723
 
 ##  Sumário
-- [1. Modelo de Domínio](#2-modelo-de-domínio)
-- [2. Prototipação](#2-prototipação)
+- [1. Especificação de Requisitos](#2-especificação-de-requisitos)
 
-## 1. Modelo de Domínio
+## 1. Especificação de Requisitos
+---
+
+### Requisitos Funcionais
+
+| Tipo | Requisito | Prioridade |
+|---|---|---|
+| RF | O policial pode registrar uma nova ocorrência, preenchendo tipo, data, local, descrição e envolvidos. | Alta |
+| RF | O policial pode anexar evidências (imagens, documentos e vídeos) a uma ocorrência. | Alta |
+| RF | O delegado pode revisar ocorrências registradas, adicionando observações e definindo o próximo passo. | Alta |
+| RF | O delegado pode aprovar ou devolver uma ocorrência ao policial responsável, com justificativa registrada. | Alta |
+| RF | O administrador pode cadastrar, editar, ativar e desativar usuários do sistema. | Alta |
+| RF | O administrador pode gerenciar os perfis de acesso e permissões de cada usuário. | Alta |
+| RF | O delegado pode arquivar ocorrências já resolvidas, mantendo o registro no sistema. | Média |
+| RNF | Por questões de segurança, o usuário deve realizar autenticação com duplo fator ao acessar funcionalidades administrativas. | Alta |
+
+---
