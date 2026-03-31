@@ -11,7 +11,7 @@
 
 ---
 
-##Sumário
+## Sumário
 
 - [1. Levantamento de Requisitos](#1-levantamento-de-requisitos)
   - [1.1 Levantamento inicial (individual)](#11-levantamento-inicial-individual)
@@ -44,16 +44,16 @@
 
 Após discussão em grupo, os requisitos foram refinados:
 
-1. O sistema deve permitir registrar ocorrências com dados completos  
-2. O sistema deve permitir consulta com filtros  
-3. O sistema deve permitir atualização de ocorrências não arquivadas  
-4. O sistema deve permitir anexar múltiplos arquivos  
-5. O sistema deve permitir controle de acesso por perfil  
-6. O sistema deve garantir segurança e rastreabilidade  
+1. O sistema deve permitir registrar ocorrências com dados completos;  
+2. O sistema deve permitir consulta com filtros;  
+3. O sistema deve permitir atualização de ocorrências não arquivadas;  
+4. O sistema deve permitir anexar múltiplos arquivos;  
+5. O sistema deve permitir controle de acesso por perfil;  
+6. O sistema deve garantir segurança e rastreabilidade;  
 
 ---
 
-# 📋 2. Especificação de Requisitos
+# 2. Especificação de Requisitos
 
 ---
 
@@ -117,9 +117,9 @@ Após discussão em grupo, os requisitos foram refinados:
 
 | Tipo | Requisito | Prioridade |
 |---|---|---|
-| RNF | O sistema deve exigir autenticação do usuário com nome e senha. | Alta |
+| RNF | O sistema deve exigir login do usuário com nome e senha. | Alta |
 | RNF | O sistema deve exigir autenticação com duplo fator de verificação. | Alta |
-| RNF | O sistema deve bloquear a conta por 30 minutos após 5 tentativas de login malsucedidas. | Alta |
+| RNF | O sistema deve bloquear a conta por 30 minutos após 5 tentativas falhas de login . | Alta |
 | RNF | O sistema deve registrar todas as ações realizadas (data, hora, usuário e IP). | Alta |
 | RNF | O sistema deve armazenar dados utilizando criptografia. | Alta |
 | RNF | O sistema deve registrar tentativas de acesso suspeitas. | Média |
