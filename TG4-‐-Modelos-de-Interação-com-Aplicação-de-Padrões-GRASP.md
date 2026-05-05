@@ -14,36 +14,57 @@
 sequenceDiagram
     autonumber
     actor P as :Policial
-    participant T as :TelaRegistro
+    participant T as :TelaRegistroOcorrencia
     participant C as :OcorrenciaController
     participant O as :Ocorrencia
+    participant E as :Evidencia
     participant AP as :ArmazenamentoPersistente
 
-    P->>T: confirmarRegistro(dados)
+    P->>T: confirmarRegistro(dados, arquivos)
     activate T
-    T->>C: registrarOcorrencia(dados)
-    activate C
-    
-    %% Padrão Especialista: A Ocorrência valida a si mesma
-    C->>O: validarDados(dados)
-    activate O
-    O-->>C: dadosValidos
-    deactivate O
-    
-    %% Regra de Negócio RN01
-    C->>O: gerarProtocolo()
-    
-    %% Padrão Fabricação: Classe criada para não sobrecarregar a Ocorrência
-    C->>AP: salvar(Ocorrencia)
-    activate AP
-    AP-->>C: sucesso
-    deactivate AP
 
-    C-->>T: exibirConfirmacao()
-    T-->>P: "Registro realizado com sucesso!"
+    T->>C: registrarOcorrencia(dados, arquivos)
+    activate C
+
+    %% GRASP Criador: Controller cria a Ocorrência
+    C->>O: criarOcorrencia(dados)
+    activate O
+
+    %% Especialista: Ocorrência valida seus próprios dados
+    O->>O: validar()
+
+    alt dados inválidos
+        O-->>C: erroValidacao
+        C-->>T: exibirErroCamposObrigatorios()
+        T-->>P: "Preencha todos os campos obrigatórios"
+        deactivate O
+    else dados válidos
+        O-->>C: dadosValidos
+
+        %% Regra de Negócio RN07
+        O->>O: definirStatus("Pendente")
+
+        %% Evidências associadas à ocorrência
+        loop para cada arquivo
+            C->>E: criarEvidencia(arquivo)
+            C->>O: adicionarEvidencia(E)
+        end
+
+        %% Fabricação + Indireção: Persistência separada
+        C->>AP: salvar(O)
+        activate AP
+
+        %% RN01: protocolo gerado na persistência
+        AP-->>C: sucesso + numeroProtocolo
+        deactivate AP
+
+        C-->>T: exibirConfirmacao(numeroProtocolo)
+        T-->>P: "Registro realizado com sucesso!"
+        deactivate O
+    end
+
     deactivate C
     deactivate T
-
 ```
 
 
