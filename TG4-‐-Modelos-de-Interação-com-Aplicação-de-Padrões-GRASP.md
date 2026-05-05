@@ -13,58 +13,39 @@
 ```mermaid
 sequenceDiagram
     autonumber
-    actor P as :Policial
-    participant T as :TelaRegistroOcorrencia
-    participant C as :OcorrenciaController
-    participant O as :Ocorrencia
-    participant E as :Evidencia
-    participant AP as :ArmazenamentoPersistente
+    actor P as Policial
+    participant T as TelaRegistroOcorrencia
+    participant C as OcorrenciaController
+    participant O as Ocorrencia
+    participant E as Evidencia
+    participant AP as ArmazenamentoPersistente
 
     P->>T: confirmarRegistro(dados, arquivos)
-    activate T
-
     T->>C: registrarOcorrencia(dados, arquivos)
-    activate C
 
-    %% GRASP Criador: Controller cria a Ocorrência
     C->>O: criarOcorrencia(dados)
-    activate O
-
-    %% Especialista: Ocorrência valida seus próprios dados
     O->>O: validar()
 
-    alt dados inválidos
+    alt dados invalidos
         O-->>C: erroValidacao
         C-->>T: exibirErroCamposObrigatorios()
-        T-->>P: "Preencha todos os campos obrigatórios"
-        deactivate O
-    else dados válidos
+        T-->>P: Preencha todos os campos obrigatorios
+    else dados validos
         O-->>C: dadosValidos
 
-        %% Regra de Negócio RN07
-        O->>O: definirStatus("Pendente")
+        O->>O: definirStatus(Pendente)
 
-        %% Evidências associadas à ocorrência
         loop para cada arquivo
             C->>E: criarEvidencia(arquivo)
-            C->>O: adicionarEvidencia(E)
+            C->>O: adicionarEvidencia
         end
 
-        %% Fabricação + Indireção: Persistência separada
         C->>AP: salvar(O)
-        activate AP
-
-        %% RN01: protocolo gerado na persistência
-        AP-->>C: sucesso + numeroProtocolo
-        deactivate AP
+        AP-->>C: sucesso e numeroProtocolo
 
         C-->>T: exibirConfirmacao(numeroProtocolo)
-        T-->>P: "Registro realizado com sucesso!"
-        deactivate O
+        T-->>P: Registro realizado com sucesso
     end
-
-    deactivate C
-    deactivate T
 ```
 
 
