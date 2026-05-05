@@ -37,11 +37,14 @@ sequenceDiagram
 
 
 ## 2. Aplicação dos Padrões GRASP
+Controlador:
+A classe OcorrenciaController foi usada para receber as ações da TelaRegistro e organizar o fluxo do sistema no caso de uso de registrar ocorrência. Assim, a interface não precisa lidar com regras de negócio, só repassa as informações, e o controlador coordena o que precisa ser feito.
 
-Controlador: A classe OcorrenciaController foi usada como ponto central para receber as ações da TelaRegistro e organizar o fluxo do sistema. Isso evita que a interface precise lidar com regras de negócio, deixando cada parte com sua responsabilidade e mantendo o sistema mais organizado.
+Especialista na Informação:
+A classe Ocorrencia ficou responsável por validar os dados e gerar o número de protocolo, já que ela tem todas as informações necessárias para isso. Faz mais sentido que ela mesma cuide dessas tarefas do que deixar isso no controlador.
 
-Especialista na Informação: A validação dos dados e a geração do protocolo ficaram com a classe Ocorrencia, já que ela possui essas informações. Dessa forma, faz mais sentido que ela mesma execute essas tarefas, sem depender do controlador para manipular seus dados, o que ajuda a reduzir o acoplamento.
+Fabricação Pura:
+A classe ArmazenamentoPersistente foi criada para cuidar da parte de salvar os dados. Se essa responsabilidade ficasse dentro da Ocorrencia, a classe ficaria com funções que não são exatamente do seu papel. Separar isso ajuda a manter o sistema mais organizado.
 
-Fabricação Pura: Foi criada a classe ArmazenamentoPersistente para cuidar apenas da parte de salvar os dados. Se isso ficasse dentro da Ocorrencia, a classe acabaria acumulando responsabilidades que não são dela. Separar isso ajuda a manter o código mais limpo e organizado.
-
-Indireção: A classe ArmazenamentoPersistente também funciona como uma ponte entre o controlador e o banco de dados. Isso evita que o sistema fique diretamente dependente do banco, facilitando mudanças futuras e manutenção.
+Indireção:
+A classe ArmazenamentoPersistente também funciona como um intermediário entre o controlador e o banco de dados. Isso evita que o restante do sistema fique muito dependente de como os dados são armazenados, o que facilita mudanças no futuro.
