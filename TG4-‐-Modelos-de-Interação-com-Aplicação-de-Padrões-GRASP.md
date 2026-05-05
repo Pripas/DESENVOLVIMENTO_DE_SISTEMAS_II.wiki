@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Diagrama de Sequência de Projeto
+## 1. Diagrama de Sequência de Projeto – Caso de Uso: Registrar Ocorrência
 
 ```mermaid
 sequenceDiagram
@@ -38,13 +38,16 @@ sequenceDiagram
 
 ## 2. Aplicação dos Padrões GRASP
 Controlador:
-A classe OcorrenciaController foi usada para receber as ações da TelaRegistro e organizar o fluxo do sistema no caso de uso de registrar ocorrência. Assim, a interface não precisa lidar com regras de negócio, só repassa as informações, e o controlador coordena o que precisa ser feito.
+A classe OcorrenciaController foi usada para receber as ações da TelaRegistro e organizar o fluxo do sistema no caso de uso de registrar ocorrência. Assim, a interface não precisa lidar com regras de negócio, apenas repassa as informações, enquanto o controlador coordena as operações entre os objetos.
 
 Especialista na Informação:
-A classe Ocorrencia ficou responsável por validar os dados e gerar o número de protocolo, já que ela tem todas as informações necessárias para isso. Faz mais sentido que ela mesma cuide dessas tarefas do que deixar isso no controlador.
+A classe Ocorrencia ficou responsável por validar os dados e gerar (ou receber) o número de protocolo, pois possui as informações necessárias para isso. Dessa forma, faz mais sentido que ela mesma execute essas tarefas, mantendo a responsabilidade próxima dos dados.
 
 Fabricação Pura:
-A classe ArmazenamentoPersistente foi criada para cuidar da parte de salvar os dados. Se essa responsabilidade ficasse dentro da Ocorrencia, a classe ficaria com funções que não são exatamente do seu papel. Separar isso ajuda a manter o sistema mais organizado.
+A classe ArmazenamentoPersistente foi criada para cuidar exclusivamente da persistência dos dados. Isso evita que a classe Ocorrencia tenha responsabilidades que não fazem parte do seu papel principal, deixando o sistema mais organizado.
 
 Indireção:
-A classe ArmazenamentoPersistente também funciona como um intermediário entre o controlador e o banco de dados. Isso evita que o restante do sistema fique muito dependente de como os dados são armazenados, o que facilita mudanças no futuro.
+A classe ArmazenamentoPersistente também atua como intermediária entre o controlador e o banco de dados. Isso reduz a dependência direta entre as classes de negócio e a forma de armazenamento, facilitando futuras alterações no sistema.
+
+Observação:
+A solução também favorece alta coesão e baixo acoplamento, já que cada classe possui responsabilidades bem definidas e dependências reduzidas. O uso dos padrões GRASP ajudou a organizar melhor o sistema, facilitando sua manutenção e evolução.
