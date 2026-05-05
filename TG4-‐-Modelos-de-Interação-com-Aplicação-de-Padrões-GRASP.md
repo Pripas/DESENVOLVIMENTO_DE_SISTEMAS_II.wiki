@@ -12,38 +12,25 @@
 
 ```mermaid
 sequenceDiagram
-    autonumber
     actor P as Policial
-    participant T as TelaRegistroOcorrencia
+    participant T as TelaRegistro
     participant C as OcorrenciaController
     participant O as Ocorrencia
-    participant E as Evidencia
     participant AP as ArmazenamentoPersistente
 
-    P->>T: confirmarRegistro(dados, arquivos)
-    T->>C: registrarOcorrencia(dados, arquivos)
+    P->>T: confirmarRegistro(dados)
+    T->>C: registrarOcorrencia(dados)
 
     C->>O: criarOcorrencia(dados)
     O->>O: validar()
 
     alt dados invalidos
-        O-->>C: erroValidacao
-        C-->>T: exibirErroCamposObrigatorios()
-        T-->>P: Preencha todos os campos obrigatorios
+        C-->>T: exibirErro()
+        T-->>P: Dados obrigatorios faltando
     else dados validos
-        O-->>C: dadosValidos
-
-        O->>O: definirStatus(Pendente)
-
-        loop para cada arquivo
-            C->>E: criarEvidencia(arquivo)
-            C->>O: adicionarEvidencia
-        end
-
+        O->>O: gerarProtocolo()
         C->>AP: salvar(O)
-        AP-->>C: sucesso e numeroProtocolo
-
-        C-->>T: exibirConfirmacao(numeroProtocolo)
+        C-->>T: confirmacao
         T-->>P: Registro realizado com sucesso
     end
 ```
