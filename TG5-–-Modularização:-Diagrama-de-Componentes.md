@@ -11,17 +11,22 @@
 ---
 
 ## Sumário
-1. Objetivo
-2. Diagrama de Componentes
-3. Descrição dos Componentes
-4. Descrição das Conexões
-5. Considerações Finais
+
+- [1. Objetivo](#1-objetivo)
+- [2. Diagrama de Componentes](#2-diagrama-de-componentes)
+- [3. Descrição dos Componentes](#3-descrição-dos-componentes)
+- [4. Descrição das Conexões](#4-descrição-das-conexões)
+- [5. Considerações Finais](#5-considerações-finais)
 
 ---
 
 ## 1. Objetivo
 
-O diagrama de componentes foi elaborado para representar uma visão de alto nível da arquitetura do sistema de gerenciamento de ocorrências policiais. Foi utilizada a visão caixa-preta, conforme apresentado em aula, pois esse tipo de modelagem permite representar os principais módulos do sistema e suas dependências sem detalhar a implementação interna. Os componentes foram organizados de forma modular, buscando baixo acoplamento, alta coesão e melhor organização da arquitetura do sistema.
+Neste artefato, buscamos representar a arquitetura geral do sistema de gerenciamento de ocorrências policiais por meio de um diagrama de componentes. A proposta foi organizar o sistema em módulos principais, facilitando a visualização das responsabilidades de cada parte e das dependências existentes entre elas.
+
+Para isso, utilizamos uma visão de alto nível, conhecida como visão caixa-preta, conforme apresentado em aula. Essa abordagem permite compreender como os componentes se relacionam sem a necessidade de detalhar suas implementações internas.
+
+A divisão dos componentes foi pensada com o objetivo de manter o sistema mais organizado, com responsabilidades bem definidas, baixo acoplamento e maior facilidade de manutenção.
 
 ---
 
@@ -58,41 +63,47 @@ flowchart TD
 ## 3. Descrição dos Componentes
 
 ### InterfaceSistema
-Responsável pela interação entre os usuários e o sistema. Permite acesso às funcionalidades de registro, consulta e gerenciamento de ocorrências.
+
+Representa a camada de interação entre os usuários e o sistema. É por meio dela que policiais, delegados e administradores acessam as funcionalidades disponíveis, como registrar ocorrências, consultar informações e gerenciar dados do sistema.
 
 ### Autenticador
-Responsável pela autenticação dos usuários através de login e validação de permissões de acesso.
+
+É responsável pelo processo de autenticação dos usuários. Esse componente valida o login e verifica se o usuário possui permissão para acessar determinadas funcionalidades, contribuindo para a segurança do sistema.
 
 ### GerenciadorOcorrencias
-Responsável pelo gerenciamento das ocorrências policiais, incluindo registro, consulta, atualização, revisão e arquivamento.
+
+É o principal componente do sistema, pois concentra as funcionalidades relacionadas às ocorrências policiais. Ele permite registrar, consultar, atualizar, revisar e arquivar ocorrências, de acordo com as permissões de cada usuário.
 
 ### GeradorRelatorios
-Responsável pela geração de relatórios e consultas gerenciais realizadas pelos delegados.
+
+Responsável por gerar relatórios e consultas gerenciais a partir das informações armazenadas no sistema. Esse componente atende principalmente às necessidades dos delegados, que podem acompanhar e analisar os registros de ocorrências.
 
 ### GerenciadorUsuarios
-Responsável pelo gerenciamento de usuários, perfis e permissões do sistema.
+
+Responsável pelo controle dos usuários do sistema, incluindo cadastro, perfis de acesso e permissões. Esse componente é importante para garantir que cada usuário tenha acesso apenas às funcionalidades compatíveis com seu papel.
 
 ### BancoDeDados
-Responsável pelo armazenamento persistente das informações do sistema, incluindo ocorrências, usuários, evidências e permissões.
+
+Representa o local onde as informações do sistema são armazenadas de forma persistente. Nele ficam registrados dados como ocorrências, usuários, evidências, permissões e demais informações necessárias para o funcionamento do sistema.
 
 ---
 
 ## 4. Descrição das Conexões
 
-O componente InterfaceSistema está conectado ao componente Autenticador, pois todos os usuários precisam realizar autenticação antes de acessar o sistema.
+A **InterfaceSistema** está conectada ao **Autenticador**, pois antes de acessar as funcionalidades do sistema, o usuário precisa realizar login e ter sua identidade validada.
 
-O componente Autenticador está conectado ao componente GerenciadorOcorrencias, garantindo que apenas usuários autorizados possam acessar funcionalidades relacionadas às ocorrências.
+O **Autenticador** está conectado ao **GerenciadorOcorrencias**, pois somente usuários autenticados e autorizados podem acessar funcionalidades relacionadas ao registro, consulta e atualização de ocorrências.
 
-O componente GerenciadorOcorrencias está conectado ao BancoDeDados, pois necessita armazenar e consultar informações relacionadas às ocorrências policiais.
+O **GerenciadorOcorrencias** está conectado ao **BancoDeDados**, pois as informações das ocorrências precisam ser armazenadas, consultadas e atualizadas de forma segura e persistente.
 
-O componente GeradorRelatorios está conectado ao BancoDeDados, pois utiliza os dados armazenados para gerar relatórios e consultas gerenciais.
+O **GeradorRelatorios** está conectado ao **BancoDeDados**, pois os relatórios são produzidos com base nas informações já registradas no sistema, como ocorrências, status, datas e responsáveis.
 
-O componente GerenciadorUsuarios está conectado ao BancoDeDados para armazenar informações relacionadas aos usuários, permissões e níveis de acesso.
+O **GerenciadorUsuarios** está conectado ao **BancoDeDados**, pois os dados dos usuários, seus perfis e suas permissões precisam ser armazenados e consultados sempre que necessário.
 
 ---
 
 ## 5. Considerações Finais
 
-A utilização do diagrama de componentes permitiu representar de forma clara a arquitetura do sistema e a comunicação entre seus principais módulos.
+A construção do diagrama de componentes ajudou a visualizar melhor a organização geral do sistema e a relação entre seus principais módulos. Com essa representação, fica mais fácil compreender como cada parte contribui para o funcionamento da aplicação.
 
-A modelagem em visão caixa-preta facilitou a representação dos componentes de alto nível do sistema, destacando suas responsabilidades e dependências principais, conforme os conceitos apresentados na disciplina.
+A escolha pela visão caixa-preta foi adequada para este momento do projeto, pois o objetivo era representar a arquitetura em nível mais alto, sem entrar em detalhes de implementação. Dessa forma, o diagrama contribui para uma melhor compreensão da estrutura do sistema e para futuras etapas de desenvolvimento.
