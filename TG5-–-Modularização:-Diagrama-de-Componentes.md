@@ -32,31 +32,8 @@ A divisão dos componentes foi pensada com o objetivo de manter o sistema mais o
 
 ## 2. Diagrama de Componentes
 
-```mermaid
-flowchart TD
 
-    Interface["<<component>><br>InterfaceSistema"]
-
-    Auth["<<component>><br>Autenticador"]
-
-    Ocorrencias["<<component>><br>GerenciadorOcorrencias"]
-
-    Relatorios["<<component>><br>GeradorRelatorios"]
-
-    Usuarios["<<component>><br>GerenciadorUsuarios"]
-
-    BD["<<component>><br>BancoDeDados"]
-
-    Interface --> Auth
-
-    Auth --> Ocorrencias
-
-    Ocorrencias --> BD
-
-    Relatorios --> BD
-
-    Usuarios --> BD
-```
+<img width="761" height="781" alt="DiagramaDeComponentes" src="https://github.com/user-attachments/assets/c567f86c-fcb5-4afd-979a-9bdd6d96b67f" />
 
 ---
 
