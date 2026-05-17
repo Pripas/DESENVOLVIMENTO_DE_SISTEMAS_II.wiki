@@ -32,7 +32,8 @@ A divisão dos componentes foi pensada com o objetivo de manter o sistema mais o
 
 ## 2. Diagrama de Componentes
 
-<img width="772" height="792" alt="DiagramaDeComponentesPolicia pgn" src="https://github.com/user-attachments/assets/6375e28d-612a-4b2a-a6ce-be08a51ef25f" />
+<img width="772" height="792" alt="DiagramaDeComponentesSis_Policia pgn" src="https://github.com/user-attachments/assets/b865963a-8539-4100-b179-d3713eab184d" />
+
 
 (Diagrama feito usando a ferramenta: Diagrams.net)
 
