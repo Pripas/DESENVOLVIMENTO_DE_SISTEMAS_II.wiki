@@ -82,8 +82,3 @@ O **GerenciadorUsuarios** está conectado ao **BancoDeDados**, pois os dados dos
 
 ---
 
-## 5. Considerações Finais
-
-A construção do diagrama de componentes ajudou a visualizar melhor a organização geral do sistema e a relação entre seus principais módulos. Com essa representação, fica mais fácil compreender como cada parte contribui para o funcionamento da aplicação.
-
-A escolha pela visão caixa-preta foi adequada para este momento do projeto, pois o objetivo era representar a arquitetura em nível mais alto, sem entrar em detalhes de implementação. Dessa forma, o diagrama contribui para uma melhor compreensão da estrutura do sistema e para futuras etapas de desenvolvimento.
