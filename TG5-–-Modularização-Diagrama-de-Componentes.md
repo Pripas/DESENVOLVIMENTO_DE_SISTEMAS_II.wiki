@@ -16,7 +16,6 @@
 - [2. Diagrama de Componentes](#2-diagrama-de-componentes)
 - [3. Descrição dos Componentes](#3-descrição-dos-componentes)
 - [4. Descrição das Conexões](#4-descrição-das-conexões)
-- [5. Considerações Finais](#5-considerações-finais)
 
 ---
 
