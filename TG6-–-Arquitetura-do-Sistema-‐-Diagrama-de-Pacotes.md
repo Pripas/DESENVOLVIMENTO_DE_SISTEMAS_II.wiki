@@ -32,21 +32,21 @@ Neste artefato, representamos a arquitetura do Sistema de Registro de Ocorrênci
 
 ## 2. Arquitetura Escolhida
 
-A arquitetura adotada é a **Arquitetura em Camadas, composta por quatro camadas principais:
+A arquitetura adotada é a **Arquitetura em Camadas**, composta por quatro camadas principais:
 
 | Camada | Responsabilidade |
 | --- | --- |
-| **Apresentação** | Interface com o usuário (telas, formulários, dashboard) |
-| **Aplicação** | Orquestração dos casos de uso e lógica de serviço |
+| **Apresentação** | Interface com o usuário, incluindo telas, formulários e dashboard |
+| **Aplicação** | Orquestração dos casos de uso e coordenação das operações do sistema |
 | **Domínio** | Entidades, regras de negócio e modelos centrais do sistema |
-| **Infraestrutura** | Persistência, acesso a dados, segurança e serviços de suporte |
+| **Infraestrutura** | Persistência, acesso a dados, segurança e serviços técnicos de suporte |
 
-**Justificativa da escolha:** A arquitetura em camadas foi a mais adequada pois:
+**Justificativa da escolha:** 
+A arquitetura em camadas foi escolhida por separar claramente as responsabilidades do sistema, facilitando a organização, manutenção e evolução do projeto. Essa escolha também está alinhada aos componentes identificados anteriormente, como InterfaceSistema, Autenticador, GerenciadorOcorrencias, GeradorRelatorios, GerenciadorUsuarios e BancoDeDados.
 
-- Separa claramente as responsabilidades já identificadas no TG5 (InterfaceSistema, Autenticador, GerenciadorOcorrencias, GeradorRelatorios, GerenciadorUsuarios, BancoDeDados);
-- Permite a evolução independente de cada camada (ex: trocar o banco de dados sem alterar as regras de negócio);
-- Atende diretamente aos critérios de qualidade definidos no TG1: **Segurança**, **Confiabilidade**, **Disponibilidade** e **Desempenho**;
-- É uma arquitetura consolidada e de fácil compreensão para a equipe de desenvolvimento.
+Além disso, essa arquitetura contribui para o baixo acoplamento e a alta coesão, pois cada camada possui uma responsabilidade bem definida e se comunica com as demais de forma organizada.
+
+
 
 ---
 
@@ -54,7 +54,9 @@ A arquitetura adotada é a **Arquitetura em Camadas, composta por quatro camadas
 
 <img width="667" height="790" alt="image" src="https://github.com/user-attachments/assets/efad8c43-610e-488c-bc18-51694bb1d35a" />
 
-O diagrama representa as quatro camadas empilhadas verticalmente. Cada camada contém seus pacotes internos. As dependências fluem sempre de cima para baixo — Apresentação → Aplicação → Domínio → Infraestrutura — nunca em sentido inverso.
+O diagrama representa a arquitetura lógica do sistema por meio de pacotes organizados em quatro camadas: Apresentação, Aplicação, Domínio e Infraestrutura.
+
+As dependências principais fluem da camada de Apresentação para a camada de Aplicação. A camada de Aplicação coordena os casos de uso e utiliza os elementos do Domínio e os serviços técnicos da Infraestrutura. Dessa forma, evita-se dependência inversa desnecessária e mantém-se a separação de responsabilidades entre as partes do sistema.
 
 ---
 
@@ -76,13 +78,13 @@ O diagrama representa as quatro camadas empilhadas verticalmente. Cada camada co
 
 ### 4.2 Camada de Aplicação
 
-Responsável por orquestrar os casos de uso do sistema. Coordena as entidades do domínio para executar as operações solicitadas pela camada de apresentação, sem conter regras de negócio em si.
+Responsável por orquestrar os casos de uso do sistema. Coordena as entidades do domínio para executar as operações solicitadas pela camada de apresentação, sem concentrar regras de negócio diretamente.
 
 | Pacote | Descrição |
 | --- | --- |
-| **Servico.Auth** | Lógica de autenticação, validação de credenciais e controle de permissões por perfil (Policial, Delegado, Administrador) |
-| **Servico.Ocorrencia** | Casos de uso: registrar, consultar, atualizar, revisar e arquivar ocorrências |
-| **Servico.Relatorio** | Geração e exportação de relatórios com base nas ocorrências registradas |
+| **Servico.Auth** | Lógica de autenticação, validação de credenciais e controle de permissões por perfil |
+| **Servico.Ocorrencia** | Casos de uso relacionados ao registro, consulta, atualização, revisão e arquivamento de ocorrências |
+| **Servico.Relatorio** | Geração e exportação de relatórios gerenciais com base nas ocorrências registradas |
 
 > **Corresponde aos componentes do TG5:** `Autenticador`, `GerenciadorOcorrencias`, `GeradorRelatorios`, `GerenciadorUsuarios`
 
